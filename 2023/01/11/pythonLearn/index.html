@@ -25,7 +25,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="http://yiliu1412.github.io/img/%E6%98%9F%E7%A9%BA.jpg">
 <meta property="article:published_time" content="2023-01-11T15:55:12.000Z">
-<meta property="article:modified_time" content="2023-02-19T17:11:04.468Z">
+<meta property="article:modified_time" content="2026-12-12T14:46:03.189Z">
 <meta property="article:author" content="逸流Mercurio">
 <meta property="article:tag" content="大学">
 <meta property="article:tag" content="编程">
@@ -280,7 +280,7 @@
               <p class="note note-info">
                 
                   
-                    本文最后更新于：2023年2月20日 凌晨
+                    本文最后更新于：2026年12月12日 晚上
                   
                 
               </p>
@@ -823,15 +823,6 @@
 <p>广义上来讲任何处理自然语言的计算机操作都可以被理解为NLP。它可以实现一些简单的功能，比如短语之间的翻译。同时，NLP也致力于完成一些具有挑战性的任务，比如完全 <em><strong>“理解”</strong></em> 人类话语。</p>
 <h4 id="分词"><a href="#分词" class="headerlink" title="分词"></a>分词</h4><p>一篇文本是由无数句话组成，而一句话又是由一个个词语组成，因此可以将<strong>词语</strong>看作是自然语言的基本单位。那么在进行NLP时，就需要先将句子中的词语分开。<br>对于英文，只需要按照空格和标点符号就可以将词语分开。但在中文文本里，所有的字都连在一起，计算机并不知道一个字应该与其前后的字连成词语，还是应该自己形成一个词语。因此，需要借助额外的工具将中文文本中的词语分隔开。这项技术被称为中文的<strong>分词</strong>。<br>分词完成后，就可以根据这些词语找到属于这个文本的特点，也就是常说的<strong>特征（feature）</strong>。对于文本而言，词语出现的频率就可以作为一项特征。那么，词频这个特征就能帮我们提取出关键词。在进行NLP时，构造<strong>词袋模型（Bag-of-Words Model）</strong>是一种常用的用于统计词频的技术。</p>
 <h4 id="词袋模型-Bag-of-Words-Model"><a href="#词袋模型-Bag-of-Words-Model" class="headerlink" title="词袋模型 Bag-of-Words Model"></a>词袋模型 Bag-of-Words Model</h4><p>定义：词袋模型是一个描述文本的模型，用于统计每个词在文本中出现的次数。该模型只记录每个词语出现的次数，而忽略语法细节和词语之间的顺序。<br>例如，对于这条评价：<code>满意物流，也满意屏幕大小</code>在构建词袋模型前，需要先进行分词。这条评价按照一定方法分隔后，就变成了：<code>满意 / 物流 / 也 / 满意 / 屏幕 / 大小</code><br>分隔后，词袋模型会统计每个词在文本中出现的次数：<code>满意:2，物流:1，也:1，屏幕:1，大小:1</code><br><img src="/../img/2023-02-20-00-53-25.png" srcset="/img/loading.gif" lazyload><br>可以看到，通过词袋模型生成的结果，词的顺序和语法都被忽略了，变成了一些词语间的组合，但又在一定程度上保留了主题信息。<strong>将复杂的词句结构降维成体现主题的词语计数，以便计算机进行后续的处理</strong>，这就是词袋模型的基本思想。</p>
-<hr>
-
-
-	<div class="row">
-    <embed src="/pdf/Python编程：从入门到实践.pdf" width="100%" height="550" type="application/pdf">
-	</div>
-
-
-
 
                 
               </div>
@@ -900,7 +891,7 @@
       
         <div class="license-meta-item license-meta-date">
           <div>更新于</div>
-          <div>2023年2月20日</div>
+          <div>2026年12月12日</div>
         </div>
       
       
